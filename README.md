@@ -90,8 +90,7 @@ netflix-content-analysis/
 │
 └── README.md                             # Project documentation
 
----
-
+```
 
 ## 🛠 Tools Used
 
@@ -106,3 +105,5 @@ netflix-content-analysis/
 - Gained experience analyzing real-world datasets
 - Improved understanding of data filtering, grouping, and aggregation
 - Learned how to document a data analysis project using GitHub
+
+
